@@ -15,7 +15,8 @@
     n1330: { label: "国税庁 No.1330 配当金を受け取ったとき(配当所得)", url: NTA + "1330.htm" },
     n1240: { label: "国税庁 No.1240 外国税額控除", url: NTA + "1240.htm" },
     n1155: { label: "国税庁 No.1155 ふるさと納税(寄附金控除)", url: NTA + "1155.htm" },
-    kakutei: { label: "国税庁 所得税の確定申告(令和8年分の確定申告書(案))", url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kakutei.htm" }
+    yoshiki8: { label: "国税庁 確定申告書等の様式・手引き等(令和8年分)", url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/syotoku/r08.htm" },
+    shikata8: { label: "国税庁 令和8年分 株式等の譲渡所得等の申告のしかた(PDF)", url: "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2026/pdf/Q/Q1.pdf" }
   };
   var ART = {
     koza: { slug: "tokutei-koza-nenkan-torihiki", label: "特定口座の「源泉徴収あり・なし」と年間取引報告書" },
@@ -233,8 +234,8 @@
     }
     check.push({
       title: "令和8年分(2026年分)の様式・手引き",
-      body: "令和8年分の確定申告書は、国税庁が「案」として公開しています(令和9年1月以降に使用でき、変更される場合があります)。手引き・確定申告特集・作成コーナーは、2026年11月24日時点で、令和8年分を確認できていません。年末までの日付とe-Taxの準備は、記事で整理しています。",
-      src: [SRC.kakutei], art: [ART.calendar, ART.etax]
+      body: "令和8年分の確定申告書・手引き・確定申告特集は公開されています。確定申告書は様式が変わり、国税庁は変更前の様式を使わないよう案内しています。作成コーナーは2027年1月上旬に公開予定です(2026年12月24日確認)。年末までの日付とe-Taxの準備は、記事で整理しています。",
+      src: [SRC.yoshiki8, SRC.shikata8], art: [ART.calendar, ART.etax]
     });
 
     return { related: related, notneeded: notneeded, check: check };
@@ -360,7 +361,7 @@
     renderGroup("申告をしなくてよい、または選べるとされる項目", "国税庁の説明で、申告しない扱いが出てくる項目です。あなたの申告が要らないという意味ではありません。", r.notneeded);
     renderGroup("あわせて確かめたい点", "", r.check);
 
-    resultRoot.appendChild(el("p", "出典: 国税庁ホームページ「タックスアンサー」(https://www.nta.go.jp/taxes/shiraberu/taxanswer/index2.htm)、「所得税の確定申告」(https://www.nta.go.jp/taxes/shiraberu/shinkoku/kakutei.htm)を加工して作成。令和8年4月1日現在法令等、2026年11月24日確認。このツールは国税庁が作成・監修したものではありません。", "checker-credit"));
+    resultRoot.appendChild(el("p", "出典: 国税庁ホームページ「タックスアンサー」(https://www.nta.go.jp/taxes/shiraberu/taxanswer/index2.htm)、「確定申告書等の様式・手引き等(令和8年分)」(https://www.nta.go.jp/taxes/shiraberu/shinkoku/syotoku/r08.htm)を加工して作成。令和8年4月1日現在法令等、2026年11月24日確認(令和8年分の様式・手引きの公開状況は2026年12月24日確認)。このツールは国税庁が作成・監修したものではありません。", "checker-credit"));
 
     progressBar.style.width = "100%";
     live.textContent = "結果を表示しました";

@@ -8,7 +8,7 @@
 <meta name="description" content="毎月の掛金・課税所得・拠出年数を入力するだけで、iDeCoの所得控除による節税額の目安を計算できる無料ツールです。個別の税務相談ではなく、制度を理解するための試算としてお使いください。">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="iDeCo節税額シミュレーター——掛金と年収から、所得控除による節税額の目安を計算する">
+<meta property="og:title" content="iDeCo節税額シミュレーター——掛金と課税所得から、所得控除による節税額の目安を計算する">
 <meta property="og:description" content="毎月の掛金・課税所得・拠出年数を入力するだけで、iDeCoの所得控除による節税額の目安を計算できる無料ツールです。個別の税務相談ではなく、制度を理解するための試算としてお使いください。">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://uuhai0625.github.io/invest-meisou-notes/ideco-setsuzei-simulator/">
@@ -89,8 +89,8 @@
     <div class="tags">
       <span class="tag">一般知識</span>
     </div>
-    <h1>iDeCo節税額シミュレーター——掛金と年収から、節税額の目安を計算する</h1>
-    <p class="meta">最終更新: 2026年11月20日(上限改正の注記を追加。計算と数値は2026年9月時点)</p>
+    <h1>iDeCo節税額シミュレーター——掛金と課税所得から、節税額の目安を計算する</h1>
+    <p class="meta">最終更新: 2026年12月24日(2026年12月分の掛金からの新しい上限に更新)</p>
   </div>
 
   <figure class="article-eyecatch">
@@ -99,14 +99,18 @@
 
   <div class="article-body">
     <div class="disclaimer-box" style="margin-top:0;">
-      <strong>2026年12月1日から、iDeCoの掛金の上限が変わります</strong>: このツールの上限と表は、改正前の金額(2026年9月時点)のままです。新しい上限は2026年12月分の掛金から適用されますが、ツールと表の更新が済むまでは、改正前の金額で計算・表示されます(区分ごとの金額と手続きは、<a href="../ideco-2026-12-kaisei/">iDeCoの掛金上限が2026年12月に上がる</a>をご覧ください)。自分の上限は、加入先の運営管理機関で確認してください。
+      <strong>2026年12月分の掛金から、上限が変わりました</strong>: このツールと下の表は、2026年12月24日に新しい上限へ更新しました。改正の内容と手続きは、<a href="../ideco-2026-12-kaisei/">iDeCoの掛金上限が2026年12月に上がる</a>にまとめています。自分の上限は、勤務先や加入先の運営管理機関で確認してください。
     </div>
 
     <div class="disclaimer-box">
-      <strong>はじめにお断り</strong>: このツールは、iDeCoの掛金が全額所得控除になることによる節税額の「目安」を試算するものであり、個別の税務相談・年金相談・投資助言ではありません。計算結果は入力値をもとにした概算であり、実際の税額・受取額を保証するものではありません。入力内容がサーバーに送信・記録されることはなく、すべてお使いの端末内で完結します。制度に関する数値は執筆時点(2026年9月)のものです。
+      <strong>はじめにお断り</strong>: このツールは、iDeCoの掛金が全額所得控除になることによる節税額の「目安」を試算するものであり、個別の税務相談・年金相談・投資助言ではありません。計算結果は入力値をもとにした概算であり、実際の税額・受取額を保証するものではありません。入力内容がサーバーに送信・記録されることはなく、すべてお使いの端末内で完結します。掛金の上限は2026年12月24日に確認したものです。
     </div>
 
-    <p>iDeCo(個人型確定拠出年金)の掛金は、全額が所得控除の対象になります。つまり、掛金を積み立てるほど、その年の所得税・住民税が軽くなるということです。ただ、「具体的にいくら軽くなるのか」は、加入区分(掛金の上限)と所得税率(課税所得の水準)によって変わるため、実感しにくい部分でもあります。このツールでは、毎月の掛金額・課税所得・拠出を続ける年数を入力するだけで、その概算を確認できます。</p>
+    <div class="disclaimer-box">
+      <strong>節税額だけでは決められません</strong>: iDeCoの資産は、原則60歳まで引き出せません。加入時と毎月の手数料がかかり、この試算では差し引いていません。運用する商品によっては元本割れすることがあります。課税所得がない人には、所得控除の効果はありません。
+    </div>
+
+    <p>iDeCo(個人型確定拠出年金)の掛金は、全額が所得控除の対象になります。課税所得がある人は、掛金の分だけ課税所得が減り、その年の所得税と翌年度の住民税が軽くなります。ただ、「具体的にいくら軽くなるのか」は、加入区分(掛金の上限)と所得税率(課税所得の水準)によって変わるため、実感しにくい部分でもあります。このツールでは、毎月の掛金額・課税所得・拠出を続ける年数を入力するだけで、その概算を確認できます。</p>
 
     <form id="ideco-sim-form" class="ideco-sim-card" novalidate>
       <div class="ideco-sim-field">
@@ -114,34 +118,41 @@
         <select id="ideco-sim-category">
           <option value="jieigyo">自営業等(第1号被保険者)</option>
           <option value="kaisha_nashi">会社員(勤め先に企業年金なし)</option>
-          <option value="kaisha_ari">会社員(企業型DCのみ/DB等併存)・公務員</option>
+          <option value="kaisha_ari">会社員(企業型DC・DB等あり)、私学共済の加入者</option>
+          <option value="koumuin">公務員(国家・地方の共済組合員)</option>
           <option value="fuyou">専業主婦・主夫(第3号被保険者)</option>
         </select>
       </div>
 
+      <div class="ideco-sim-field" id="ideco-sim-employer-field" hidden>
+        <label for="ideco-sim-employer">会社の掛金など(月額・円)</label>
+        <input type="number" id="ideco-sim-employer" min="0" step="100" inputmode="numeric" aria-describedby="ideco-sim-employer-hint">
+        <span class="ideco-sim-hint" id="ideco-sim-employer-hint">iDeCoの上限から引かれる額です。企業型DCだけの人は、会社が出す額(事業主掛金)を入れます。DB(確定給付企業年金)などだけの人は、「他制度掛金相当額」を入れます。両方ある人は2つの合計です。企業型DCがある人は加入者専用サイト、ない人は勤務先で確認できます。私学共済の人は、確認した額に含まれていなければ7,000円を足します。自分で上乗せした掛金(マッチング拠出)は入れません。</span>
+      </div>
+
       <div class="ideco-sim-field">
         <label for="ideco-sim-contribution">毎月の掛金額(円)</label>
-        <input type="number" id="ideco-sim-contribution" min="5000" step="1000" value="20000" inputmode="numeric">
-        <span class="ideco-sim-hint" id="ideco-sim-contribution-hint"></span>
+        <input type="number" id="ideco-sim-contribution" min="5000" step="1000" value="20000" inputmode="numeric" aria-describedby="ideco-sim-contribution-hint">
+        <span class="ideco-sim-hint" id="ideco-sim-contribution-hint" aria-live="polite"></span>
       </div>
 
       <div class="ideco-sim-row">
         <div class="ideco-sim-field">
           <label for="ideco-sim-income">課税される所得金額(年間・円)</label>
-          <input type="number" id="ideco-sim-income" min="0" step="10000" value="4000000" inputmode="numeric">
-          <span class="ideco-sim-hint">源泉徴収票の「給与所得控除後の金額」から、社会保険料控除・基礎控除等の各種所得控除を差し引いた金額です。目安が分からない場合は、下の速算表を参考にしてください。</span>
+          <input type="number" id="ideco-sim-income" min="0" step="10000" value="4000000" inputmode="numeric" aria-describedby="ideco-sim-income-hint">
+          <span class="ideco-sim-hint" id="ideco-sim-income-hint">年収ではありません。源泉徴収票の「給与所得控除後の金額」から、社会保険料控除・基礎控除等の各種所得控除を差し引いた金額です。目安が分からない場合は、下の速算表を参考にしてください。</span>
         </div>
         <div class="ideco-sim-field">
           <label for="ideco-sim-years">掛金を拠出する年数(年)</label>
-          <input type="number" id="ideco-sim-years" min="1" max="45" step="1" value="20" inputmode="numeric">
-          <span class="ideco-sim-hint">60歳になるまでの残り年数などを目安に入力してください(最大65歳まで拠出可能な場合もあります)</span>
+          <input type="number" id="ideco-sim-years" min="1" max="45" step="1" value="20" inputmode="numeric" aria-describedby="ideco-sim-years-hint">
+          <span class="ideco-sim-hint" id="ideco-sim-years-hint">60歳になるまでの残り年数などを目安に入力してください(60歳以降も、条件を満たせば70歳になるまで拠出できる場合があります)</span>
         </div>
       </div>
 
       <div class="ideco-sim-field">
         <label for="ideco-sim-return">運用利回り(年率・任意、%)</label>
-        <input type="number" id="ideco-sim-return" min="0" max="15" step="0.1" value="3" inputmode="decimal">
-        <span class="ideco-sim-hint">将来の受取見込み額を試算する場合のみ使用する仮の数値です。将来の運用成果を保証するものではありません。</span>
+        <input type="number" id="ideco-sim-return" min="0" max="15" step="0.1" value="3" inputmode="decimal" aria-describedby="ideco-sim-return-hint">
+        <span class="ideco-sim-hint" id="ideco-sim-return-hint">将来の受取見込み額を試算する場合のみ使用する仮の数値です。将来の運用成果を保証するものではありません。</span>
       </div>
 
       <button class="ideco-sim-btn" type="submit">計算する</button>
@@ -166,31 +177,31 @@
           </div>
         </div>
         <p class="ideco-sim-result-breakdown" id="ideco-sim-out-breakdown"></p>
-        <p class="ideco-sim-result-note">うち運用益の概算: <span id="ideco-sim-out-gain">—</span>(累計掛金額との差額、毎月拠出・複利運用で試算)。この受取見込み額は、実際に受け取る際にかかる税金(退職所得控除・公的年金等控除など、受取方法により大きく変わります)を差し引く前の金額です。入力した運用利回りは仮の数値であり、将来の運用成果を保証するものではありません。</p>
+        <p class="ideco-sim-result-note">うち運用益の概算: <span id="ideco-sim-out-gain">—</span>(累計掛金額との差額、毎月拠出・複利運用で試算)。この受取見込み額は、実際に受け取る際にかかる税金(退職所得控除・公的年金等控除など、受取方法により大きく変わります)と、iDeCoの手数料を差し引く前の金額です。累計節税額は、課税所得がずっと同じと仮定した額です。原則60歳まで引き出せず、元本割れすることもあります。入力した運用利回りは仮の数値であり、将来の運用成果を保証するものではありません。</p>
       </div>
     </form>
 
     <h2>年間節税額の早見表(参考)</h2>
-    <p>掛金と課税所得の水準を入力するのが面倒な場合は、下の早見表でおおよその年間節税額を確認できます。同じ税率区分の中であれば、課税所得の金額によらず節税額は一定です(上記シミュレーターと同じ計算式を使用)。</p>
-    <div class="table-scroll" tabindex="0" role="region" aria-label="比較表(横にスクロールできます)">
+    <p>掛金と課税所得の水準を入力するのが面倒な場合は、下の早見表でおおよその年間節税額を確認できます。掛金の年額を引いた後の課税所得も、同じ税率区分に収まる場合の金額です。下の区分にまたがる人や、掛金の年額が課税所得を超える人は、これより少なくなります。その場合は、上のシミュレーターで計算してください。</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="年間節税額の早見表(横にスクロールできます)">
     <table class="compare-table">
-      <thead><tr><th>課税所得の水準(所得税率)</th><th>月10,000円</th><th>月20,000円</th><th>月23,000円</th><th>月68,000円</th></tr></thead>
+      <thead><tr><th>課税所得の水準(所得税率)</th><th>月10,000円</th><th>月20,000円</th><th>月23,000円</th><th>月62,000円</th><th>月75,000円</th></tr></thead>
       <tbody>
-        <tr><th scope="row">195万円以下(5%)</th><td>18,126円</td><td>36,252円</td><td>41,690円</td><td>123,257円</td></tr>
-        <tr><th scope="row">195万円超 330万円以下(10%)</th><td>24,252円</td><td>48,504円</td><td>55,780円</td><td>164,914円</td></tr>
-        <tr><th scope="row">330万円超 695万円以下(20%)</th><td>36,504円</td><td>73,008円</td><td>83,959円</td><td>248,227円</td></tr>
-        <tr><th scope="row">695万円超 900万円以下(23%)</th><td>40,180円</td><td>80,359円</td><td>92,413円</td><td>273,221円</td></tr>
-        <tr><th scope="row">900万円超 1,800万円以下(33%)</th><td>52,432円</td><td>104,863円</td><td>120,593円</td><td>356,535円</td></tr>
-        <tr><th scope="row">1,800万円超 4,000万円以下(40%)</th><td>61,008円</td><td>122,016円</td><td>140,318円</td><td>414,854円</td></tr>
-        <tr><th scope="row">4,000万円超(45%)</th><td>67,134円</td><td>134,268円</td><td>154,408円</td><td>456,511円</td></tr>
+        <tr><th scope="row">195万円以下(5%)</th><td>18,126円</td><td>36,252円</td><td>41,690円</td><td>112,381円</td><td>135,945円</td></tr>
+        <tr><th scope="row">195万円超 330万円以下(10%)</th><td>24,252円</td><td>48,504円</td><td>55,780円</td><td>150,362円</td><td>181,890円</td></tr>
+        <tr><th scope="row">330万円超 695万円以下(20%)</th><td>36,504円</td><td>73,008円</td><td>83,959円</td><td>226,325円</td><td>273,780円</td></tr>
+        <tr><th scope="row">695万円超 900万円以下(23%)</th><td>40,180円</td><td>80,359円</td><td>92,413円</td><td>249,114円</td><td>301,347円</td></tr>
+        <tr><th scope="row">900万円超 1,800万円以下(33%)</th><td>52,432円</td><td>104,863円</td><td>120,593円</td><td>325,076円</td><td>393,237円</td></tr>
+        <tr><th scope="row">1,800万円超 4,000万円以下(40%)</th><td>61,008円</td><td>122,016円</td><td>140,318円</td><td>378,250円</td><td>457,560円</td></tr>
+        <tr><th scope="row">4,000万円超(45%)</th><td>67,134円</td><td>134,268円</td><td>154,408円</td><td>416,231円</td><td>503,505円</td></tr>
       </tbody>
     </table>
     </div>
-    <p>掛金月額の欄は、上の「加入区分ごとの掛金上限」で紹介している代表的な金額(20,000円・23,000円・68,000円)に、目安として10,000円を加えた4パターンです。年間節税額は、いずれも所得税(復興特別所得税込み)と住民税(一律10%と仮定)の合計です。</p>
+    <p>掛金月額の欄は、下の「加入区分ごとの掛金上限」にある主な金額(23,000円・62,000円・75,000円)に、目安として10,000円と20,000円を加えた5パターンです。公務員の54,000円は、上のシミュレーターで計算できます。上限まで出すことをすすめるものではありません。年間節税額は、いずれも所得税(復興特別所得税込み)と住民税(一律10%と仮定)の合計です。</p>
 
     <h2>所得税の速算表(参考)</h2>
-    <p>節税額の計算では、課税所得の水準に応じた次の所得税率(限界税率)を使っています。住民税は自治体を問わず一律10%として計算し、所得税額には復興特別所得税(2.1%)をあわせて計上しています。</p>
-    <div class="table-scroll" tabindex="0" role="region" aria-label="比較表(横にスクロールできます)">
+    <p>節税額の計算では、課税所得の水準に応じた次の所得税率を使い、掛金を引く前と後の税額の差を出しています。住民税は自治体を問わず一律10%として計算し、所得税額には復興特別所得税(2.1%)をあわせて計上しています。</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="所得税の速算表(横にスクロールできます)">
     <table class="compare-table">
       <thead><tr><th>課税される所得金額</th><th>所得税率</th></tr></thead>
       <tbody>
@@ -206,28 +217,30 @@
     </div>
 
     <h2>加入区分ごとの掛金上限(参考)</h2>
-    <div class="table-scroll" tabindex="0" role="region" aria-label="比較表(横にスクロールできます)">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="加入区分ごとの掛金上限(横にスクロールできます)">
     <table class="compare-table">
-      <thead><tr><th>加入者区分</th><th>月額上限(改正前・2026年9月時点)</th></tr></thead>
+      <thead><tr><th>加入者区分</th><th>月額上限(2026年12月分の掛金から)</th></tr></thead>
       <tbody>
-        <tr><th scope="row">自営業等(第1号被保険者)</th><td>68,000円(国民年金基金・付加保険料と合算枠)</td></tr>
-        <tr><th scope="row">会社員(勤め先に企業年金なし)</th><td>23,000円</td></tr>
-        <tr><th scope="row">会社員(企業型DCのみ/DB等併存)・公務員</th><td>20,000円</td></tr>
-        <tr><th scope="row">専業主婦・主夫(第3号被保険者)</th><td>23,000円</td></tr>
+        <tr><th scope="row">自営業等(第1号被保険者)・任意加入</th><td>75,000円(国民年金基金・付加保険料と合算枠)</td></tr>
+        <tr><th scope="row">会社員(勤め先に企業年金なし)</th><td>62,000円</td></tr>
+        <tr><th scope="row">会社員(企業型DC・DB等あり)</th><td>62,000円から、企業型DCの事業主掛金と、DB等の他制度掛金相当額を引いた額</td></tr>
+        <tr><th scope="row">公務員(国家・地方の共済組合員)</th><td>54,000円(62,000円−共済掛金相当額8,000円)</td></tr>
+        <tr><th scope="row">専業主婦・主夫(第3号被保険者)</th><td>23,000円(改正前と同じ)</td></tr>
+        <tr><th scope="row">60歳以上70歳未満の第5号加入者(新設)</th><td>62,000円(企業年金等がある場合は、その分を引いた額)</td></tr>
       </tbody>
     </table>
     </div>
-    <p class="table-note">この表は改正前の上限です。2026年12月分の掛金から、専業主婦・主夫(第3号)を除く区分で上限が上がります(<a href="../ideco-2026-12-kaisei/">iDeCoの掛金上限が2026年12月に上がる</a>を参照)。</p>
+    <p class="table-note">出典: 国民年金基金連合会の「K-033」と「共済掛金相当額等について」(どちらも2026年12月1日現在)、厚生労働省「DC拠出限度額」(リンクは<a href="../ideco-2026-12-kaisei/">改正の記事</a>の参照元にあります)。2026年12月24日確認。付加年金の保険料(月400円)を納めている第1号の人は74,000円(400円を引き、1,000円単位にした額)、私学共済だけに加入している人は55,000円です。引いた後の額が掛金の最低額(月5,000円)を下回ると、拠出できません。企業型DCでマッチング拠出をしている人と、会社の掛金が年単位の人は、iDeCoに加入できません。第5号加入者の計算には、このツールは対応していません。</p>
     <p>自分がどの区分に当てはまるか、企業型DCの加入状況などが分からない場合は、<a href="../ideco-dc-nisa-heiyou/">iDeCo・企業型DC・新NISA、会社員はどう組み合わせて考えるか</a>の「自分の加入状況は、どこで確認できるか」もあわせてご覧ください。</p>
 
     <div class="disclaimer-box">
-      <strong>免責事項</strong>: 本ツールは、iDeCoの掛金にかかる所得控除の効果を試算する目的で作成したものであり、個別の税務相談・年金相談・投資助言ではなく、特定の金融商品・制度の利用を推奨するものでもありません。計算対象は掛金の所得控除による節税額のみで、実際に受け取る際にかかる税金(退職所得控除・公的年金等控除など、受取方法や他の所得状況により大きく変わります)は考慮していません。住民税率は自治体により均等割額等に差がある場合がありますが、ここでは所得割を一律10%と仮定しています。節税額は、入力された課税所得の税率区分(限界税率)を掛金全額に一律適用して試算しているため、課税所得が税率の境界付近にある場合は、実際の節税額より大きめに算出されることがあります。運用利回りは入力された仮の数値であり、将来の運用成果を保証するものではなく、投資には元本割れのリスクがあります。ご自身の正確な課税所得・加入区分・掛金上限については、源泉徴収票、勤務先の担当部門、年金事務所、税理士等の専門家にご確認ください。税務・年金・投資に関する最終的な判断は、ご自身の責任において行ってください。なお、本ツールをきっかけとした個別の税務・投資相談・勧誘・DMでのご連絡には一切対応しておらず、判断材料になりうる情報は公開のページという形でしか発信していません。サイト全体の運営方針・免責事項は<a href="../disclaimer/">こちら</a>もあわせてご覧ください。
+      <strong>免責事項</strong>: 本ツールは、iDeCoの掛金にかかる所得控除の効果を試算する目的で作成したものであり、個別の税務相談・年金相談・投資助言ではなく、特定の金融商品・制度の利用を推奨するものでもありません。計算するのは、掛金の所得控除による節税額の目安と、入力した仮の利回りによる受取見込み額(税引前・手数料を引く前)です。実際に受け取る際にかかる税金(退職所得控除・公的年金等控除など、受取方法や他の所得状況により大きく変わります)は考慮していません。住民税率は自治体により均等割額等に差がある場合がありますが、ここでは所得割を一律10%と仮定しています。節税額は、課税所得から掛金の年額を引く前と後の税額の差で試算しています。課税所得は、拠出中ずっと同じで、所得税と住民税でも同じ額と仮定しています。運用利回りは入力された仮の数値であり、将来の運用成果を保証するものではなく、投資には元本割れのリスクがあります。ご自身の正確な課税所得・加入区分・掛金上限については、源泉徴収票、勤務先の担当部門、年金事務所、税理士等の専門家にご確認ください。税務・年金・投資に関する最終的な判断は、ご自身の責任において行ってください。なお、本ツールをきっかけとした個別の税務・投資相談・勧誘・DMでのご連絡には一切対応しておらず、判断材料になりうる情報は公開のページという形でしか発信していません。サイト全体の運営方針・免責事項は<a href="../disclaimer/">こちら</a>もあわせてご覧ください。
     </div>
 
     <p class="next-read">あわせて読みたい: <a href="../ideco-2026-12-kaisei/">iDeCoの掛金上限が2026年12月に上がる——何が変わり、何は変わらないのか</a> / <a href="../ideco-nenmatsu-chosei/">iDeCoの控除証明書はいつ届く?(令和8年分)</a></p>
     <div class="share-row">
       <span class="share-label">この記事が参考になったら</span>
-      <a class="share-btn" href="https://twitter.com/intent/tweet?text=iDeCo%E7%AF%80%E7%A8%8E%E9%A1%8D%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%E2%80%94%E2%80%94%E6%8E%9B%E9%87%91%E3%81%A8%E5%B9%B4%E5%8F%8E%E3%81%8B%E3%82%89%E3%80%81%E6%89%80%E5%BE%97%E6%8E%A7%E9%99%A4%E3%81%AB%E3%82%88%E3%82%8B%E7%AF%80%E7%A8%8E%E9%A1%8D%E3%81%AE%E7%9B%AE%E5%AE%89%E3%82%92%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B&url=https%3A//uuhai0625.github.io/invest-meisou-notes/ideco-setsuzei-simulator/" target="_blank" rel="noopener">Xでシェア</a>
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=iDeCo%E7%AF%80%E7%A8%8E%E9%A1%8D%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%E2%80%94%E2%80%94%E6%8E%9B%E9%87%91%E3%81%A8%E8%AA%B2%E7%A8%8E%E6%89%80%E5%BE%97%E3%81%8B%E3%82%89%E3%80%81%E6%89%80%E5%BE%97%E6%8E%A7%E9%99%A4%E3%81%AB%E3%82%88%E3%82%8B%E7%AF%80%E7%A8%8E%E9%A1%8D%E3%81%AE%E7%9B%AE%E5%AE%89%E3%82%92%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B&url=https%3A//uuhai0625.github.io/invest-meisou-notes/ideco-setsuzei-simulator/" target="_blank" rel="noopener">Xでシェア</a>
     </div>
     <div class="related-articles" id="related-articles"></div>
   </div>
@@ -246,6 +259,6 @@
 <script src="../articles-data.js"></script>
 <script src="../related-articles.js" defer></script>
 <script src="../feedback.js?v=2" defer></script>
-<script src="simulator.js?v=2" defer></script>
+<script src="simulator.js?v=5" defer></script>
 </body>
 </html>

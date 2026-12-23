@@ -70,7 +70,7 @@ const ARTICLES_DATA = [
   { slug: 'toushi-nenmatsu-calendar', title: 'NISA・iDeCo・特定口座の年末カレンダー——2026年11月から2027年3月までの日付(令和8年分)', tags: ['ippan'], related: ['nisa-uridashi-tetsuzuki', 'nisa-tsumitate-gaku'], tool: 'toushi-yougo-shu' },
   { slug: 'gaikoku-zeigaku-koujo', title: '米国株の配当に引かれた外国の税は、日本の所得税から差し引けるのか——外国税額控除と口座ごとの違い(令和8年分)', tags: ['ippan'], related: ['gaika-shisan-kiso', 'haito-shinkoku-fuyou-juminzei'], tool: 'kakutei-shinkoku-youhi-checker' },
   { slug: 'furusato-onestop-kabu-shinkoku', title: '株の確定申告をすると、ふるさと納税のワンストップ特例はどうなるのか——申告するときの寄附金控除の入れ方(令和8年分)', tags: ['ippan'], related: ['haito-shinkoku-fuyou-juminzei', 'toushi-kakutei-shinkoku'], tool: 'kakutei-shinkoku-youhi-checker' },
-  { slug: 'kabu-shinkoku-juminzei-chousyu', title: '株の確定申告をすると、住民税の通知は勤務先に届くのか——申告書の「徴収方法」欄の読み方(令和7年分の案内)', tags: ['ippan'], related: ['haito-shinkoku-fuyou-juminzei', 'toushi-kakutei-shinkoku'], tool: 'kakutei-shinkoku-youhi-checker' },
+  { slug: 'kabu-shinkoku-juminzei-chousyu', title: '株の確定申告をすると、住民税の通知は勤務先に届くのか——申告書の「徴収方法」欄の読み方(令和8年分)', tags: ['ippan'], related: ['haito-shinkoku-fuyou-juminzei', 'toushi-kakutei-shinkoku'], tool: 'kakutei-shinkoku-youhi-checker' },
   { slug: 'kakutei-shinkoku-youhi-checker', title: '確定申告は必要?株・配当・NISAの要否チェッカー', tags: ['ippan'], type: 'tool', related: ['toushi-kakutei-shinkoku', 'jouto-sonshitsu-kurikoshi-kojo'] },
   { slug: 'tsumitate-fukuri-simulator', title: '積立シミュレーター——毎月の積立額と年数から、元本と評価額を試算する', tags: ['ippan'], type: 'tool', related: ['nisa-tsumitate-gaku', 'tsumitate-ikkatsu-hikaku'] },
   { slug: 'kyu-nisa-2022-manryo', title: '一般NISA(旧NISA)の2022年買付分は、2026年末で非課税期間が終わる——課税口座への移管と、取得価額の置き換わり', tags: ['ippan'], related: ['nisa-uridashi-tetsuzuki', 'nisa-nenmatsu-kaitsuke'], tool: 'toushi-yougo-shu' },
