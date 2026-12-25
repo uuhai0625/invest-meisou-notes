@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://uuhai0625.github.io/invest-meisou-notes/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://uuhai0625.github.io/invest-meisou-notes/toushi-guide/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://uuhai0625.github.io/invest-meisou-notes/category/ippan/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://uuhai0625.github.io/invest-meisou-notes/category/kigyou/</loc>
@@ -287,6 +287,10 @@
   <url>
     <loc>https://uuhai0625.github.io/invest-meisou-notes/kabu-shinkoku-juminzei-chousyu/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://uuhai0625.github.io/invest-meisou-notes/haito-shinkoku-simulator/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://uuhai0625.github.io/invest-meisou-notes/kakutei-shinkoku-youhi-checker/</loc>

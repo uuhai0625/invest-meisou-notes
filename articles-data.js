@@ -72,6 +72,7 @@ const ARTICLES_DATA = [
   { slug: 'furusato-onestop-kabu-shinkoku', title: '株の確定申告をすると、ふるさと納税のワンストップ特例はどうなるのか——申告するときの寄附金控除の入れ方(令和8年分)', tags: ['ippan'], related: ['haito-shinkoku-fuyou-juminzei', 'toushi-kakutei-shinkoku'], tool: 'kakutei-shinkoku-youhi-checker' },
   { slug: 'kabu-shinkoku-juminzei-chousyu', title: '株の確定申告をすると、住民税の通知は勤務先に届くのか——申告書の「徴収方法」欄の読み方(令和8年分)', tags: ['ippan'], related: ['haito-shinkoku-fuyou-juminzei', 'toushi-kakutei-shinkoku'], tool: 'kakutei-shinkoku-youhi-checker' },
   { slug: 'kakutei-shinkoku-youhi-checker', title: '確定申告は必要?株・配当・NISAの要否チェッカー', tags: ['ippan'], type: 'tool', related: ['toushi-kakutei-shinkoku', 'jouto-sonshitsu-kurikoshi-kojo'] },
+  { slug: 'haito-shinkoku-simulator', title: '配当の確定申告シミュレーター——申告する・しないで、税額がいくら違うかを計算する', tags: ['ippan'], type: 'tool', related: ['haito-shinkoku-fuyou-juminzei', 'tokutei-koza-nenkan-torihiki'] },
   { slug: 'tsumitate-fukuri-simulator', title: '積立シミュレーター——毎月の積立額と年数から、元本と評価額を試算する', tags: ['ippan'], type: 'tool', related: ['nisa-tsumitate-gaku', 'tsumitate-ikkatsu-hikaku'] },
   { slug: 'kyu-nisa-2022-manryo', title: '一般NISA(旧NISA)の2022年買付分は、2026年末で非課税期間が終わる——課税口座への移管と、取得価額の置き換わり', tags: ['ippan'], related: ['nisa-uridashi-tetsuzuki', 'nisa-nenmatsu-kaitsuke'], tool: 'toushi-yougo-shu' },
   { slug: 'toushin-cost-keisan', title: '投資信託の信託報酬の差を計算する——0.1%と1%は、将来いくらの差になるか', tags: ['ippan'], type: 'tool', related: ['toushin-etf-hikaku', 'tsumitate-fukuri-simulator'] },

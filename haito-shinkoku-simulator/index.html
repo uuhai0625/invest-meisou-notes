@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="max-image-preview:large">
+<title>配当の確定申告シミュレーター|総合課税・申告分離・申告不要の税額を比較(令和8年分)|資産形成の瞑想ノート</title>
+<meta name="description" content="配当は総合課税と申告分離課税のどっちで申告すると税額がいくらか、申告しない場合と並べて計算する無料ツールです。配当の額と課税所得を入れると、3つの方式の目安が出ます。配当控除と令和8年分の税率に対応。">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="配当の確定申告シミュレーター——申告する・しないで、税額がいくら違うかを計算する">
+<meta property="og:description" content="配当は総合課税と申告分離課税のどっちで申告すると税額がいくらか、申告しない場合と並べて計算する無料ツールです。配当の額と課税所得を入れると、3つの方式の目安が出ます。配当控除と令和8年分の税率に対応。">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://uuhai0625.github.io/invest-meisou-notes/haito-shinkoku-simulator/">
+<meta property="og:image" content="https://uuhai0625.github.io/invest-meisou-notes/images/eyecatch/haito-shinkoku-simulator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<link rel="canonical" href="https://uuhai0625.github.io/invest-meisou-notes/haito-shinkoku-simulator/">
+<link rel="alternate" type="application/rss+xml" title="資産形成の瞑想ノート" href="https://uuhai0625.github.io/invest-meisou-notes/rss.xml">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="配当の確定申告シミュレーター">
+<meta name="twitter:description" content="配当は総合課税と申告分離課税のどっちで申告すると税額がいくらか、申告しない場合と並べて計算する無料ツールです。配当の額と課税所得を入れると、3つの方式の目安が出ます。配当控除と令和8年分の税率に対応。">
+<meta name="twitter:image" content="https://uuhai0625.github.io/invest-meisou-notes/images/eyecatch/haito-shinkoku-simulator.jpg">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📓</text></svg>">
+<meta name="theme-color" content="#f4efe1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1c20" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=79">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "資産形成の瞑想ノート", "item": "https://uuhai0625.github.io/invest-meisou-notes/" },
+    { "@type": "ListItem", "position": 2, "name": "一般知識", "item": "https://uuhai0625.github.io/invest-meisou-notes/category/ippan/" },
+    { "@type": "ListItem", "position": 3, "name": "配当の確定申告シミュレーター", "item": "https://uuhai0625.github.io/invest-meisou-notes/haito-shinkoku-simulator/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "配当の確定申告シミュレーター",
+  "url": "https://uuhai0625.github.io/invest-meisou-notes/haito-shinkoku-simulator/",
+  "description": "配当は総合課税と申告分離課税のどっちで申告すると税額がいくらか、申告しない場合と並べて計算する無料ツールです。配当の額と課税所得を入れると、3つの方式の目安が出ます。配当控除と令和8年分の税率に対応。",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (Web browser)",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "inLanguage": "ja"
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5128601654376423"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ</a>
+
+<header class="site-header">
+  <div class="wrap site-header-inner">
+    <a class="site-header-logo" href="../">資産形成の<span class="accent">瞑想ノート</span></a>
+    <nav class="site-header-nav" aria-label="カテゴリ">
+      <a href="../toushi-guide/">ガイド</a>
+      <a href="../category/ippan/">一般知識</a>
+      <a href="../category/fudousan/">不動産</a>
+      <a href="../category/nikki/">投資日記</a>
+      <a href="../category/kigyou/">企業分析</a>
+      <a href="../category/kasoutsuka/">暗号資産</a>
+    </nav>
+    <button class="site-header-search-toggle" type="button" aria-label="検索を開く" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </button>
+  </div>
+  <div class="site-header-search-panel" id="site-header-search-panel" hidden>
+    <form class="wrap" action="../" method="get">
+      <input type="search" name="q" placeholder="記事を検索(例: NISA、暗号資産、証券口座)" aria-label="記事を検索">
+    </form>
+  </div>
+</header>
+
+<main id="main" class="wrap article-page">
+  <nav class="breadcrumb" aria-label="パンくず"><a href="../">トップ</a><span aria-hidden="true">›</span><a href="../category/ippan/">一般知識</a><span aria-hidden="true">›</span><span aria-current="page">配当の確定申告シミュレーター</span></nav>
+  <div class="article-header">
+    <div class="tags">
+      <span class="tag">一般知識</span>
+    </div>
+    <h1>配当の確定申告シミュレーター——申告する・しないで、税額がいくら違うかを計算する</h1>
+    <p class="meta">2026年12月26日(令和8年分の税率)</p>
+  </div>
+
+  <figure class="article-eyecatch">
+    <img src="../images/eyecatch/haito-shinkoku-simulator.jpg" alt="高さの違う3本の棒を並べ、金色の線で比べている様子を表した抽象的なイメージ" width="1200" height="675" loading="eager">
+  </figure>
+
+  <div class="article-body">
+    <div class="byline-note">文責: うーはい(会社員。金融・税務の専門家ではありません)。生成AIでツールの作成と資料との照合を行い、運営者が確認して公開しています。<a href="../profile/">運営者について</a></div>
+    <p>上場株式や投資信託の配当は、確定申告をしないことも、申告して税金を計算し直すこともできます。このツールは、配当の額と課税所得から、3つの方式の税額の目安を並べて計算します(<a href="#houshiki">3つの方式の違い</a>)。</p>
+
+    <div class="disclaimer-box">
+      <strong>税額だけでは決められません</strong>: 国民健康保険の人や、家族の扶養に入っている人は、保険料や家族の税金が増えることがあります。計算の後に<a href="#haitteinai">この計算に入っていないもの</a>を確認してください。
+    </div>
+
+    <noscript><p>計算にはJavaScriptが必要です。下の早見表は、そのまま見られます。</p></noscript>
+    <form id="haito-sim-form" class="ideco-sim-card" novalidate>
+      <div class="ideco-sim-field">
+        <label for="haito-sim-dividend">1年間の配当・分配金(税引前・円)</label>
+        <input type="number" id="haito-sim-dividend" min="1" step="1" value="100000" inputmode="numeric" aria-describedby="haito-sim-dividend-hint haito-sim-error">
+        <span class="ideco-sim-hint" id="haito-sim-dividend-hint">手取りではなく、税金が引かれる前の額です。特定口座なら、年間取引報告書の「配当等の額」で確認できます。NISA口座の非課税の配当と、元本払戻金(特別分配金)は入れません。</span>
+      </div>
+
+      <div class="ideco-sim-field">
+        <label for="haito-sim-kind">配当の種類</label>
+        <select id="haito-sim-kind" aria-describedby="haito-sim-kind-hint">
+          <option value="kabu">日本の会社の株・日本株の指数に連動するETFなど</option>
+          <option value="toushin">投資信託(外貨建て・株式以外の資産が、どちらも50%以下)</option>
+          <option value="toushin_gaika">投資信託(外貨建てか株式以外が50%超、どちらも75%以下)</option>
+          <option value="nashi">外国株・外国株指数のETF・REIT・どちらかが75%を超える投資信託など(配当控除なし)</option>
+        </select>
+        <span class="ideco-sim-hint" id="haito-sim-kind-hint">総合課税で使える配当控除の率が変わります。投資信託は、実際の比率ではなく、目論見書や約款にある上限で選びます。上限の定めがなければ「配当控除なし」です。種類が複数ある人は、1つずつ計算すると傾向が分かります。</span>
+      </div>
+
+      <div class="ideco-sim-field">
+        <label for="haito-sim-base">課税される所得金額(配当を除く・年間・円)</label>
+        <input type="number" id="haito-sim-base" min="0" step="1000" value="3000000" inputmode="numeric" aria-describedby="haito-sim-base-hint haito-sim-error">
+        <span class="ideco-sim-hint" id="haito-sim-base-hint">年収ではありません。会社員なら、源泉徴収票の「給与所得控除後の金額」から「所得控除の額の合計額」を引いた額が目安です。確定申告をした人は、申告書の「課税される所得金額」が目安です(配当を申告した年は、その分を除きます)。引いて0円以下になる人は0と入れます。</span>
+      </div>
+
+      <div class="ideco-sim-field">
+        <label for="haito-sim-loss">上場株式等の売却損(任意・円)</label>
+        <input type="number" id="haito-sim-loss" min="0" step="1" value="0" inputmode="numeric" aria-describedby="haito-sim-loss-hint haito-sim-error">
+        <span class="ideco-sim-hint" id="haito-sim-loss-hint">売却損がない人は0のままで構いません。申告分離課税を選んだ時だけ、配当から差し引けます。今年の損と、前年までの3年間に申告して繰り越した損を合わせ、申告する今年の売却益を引いて残る額を、マイナスをつけずに入れます。NISA口座の損は入れません。源泉徴収ありの特定口座で配当と損が差し引き済みの人は、実際の額と合いません。</span>
+      </div>
+
+      <p id="haito-sim-error" class="ideco-sim-hint" role="alert" style="color:var(--gold-text);font-weight:700;"></p>
+      <button class="ideco-sim-btn" type="submit">計算する</button>
+
+      <div class="ideco-sim-result" id="haito-sim-result" role="status" aria-live="polite">
+        <p class="ideco-sim-result-breakdown" id="haito-sim-result-title" tabindex="-1" style="margin-top:0;">配当にかかる税額の目安(所得税・復興特別所得税・住民税の合計)</p>
+        <div class="ideco-sim-result-grid">
+          <div class="ideco-sim-result-item">
+            <span class="label">申告しない(申告不要)</span>
+            <span class="value" id="haito-sim-fuyou-total">—</span>
+            <span class="label" id="haito-sim-fuyou-detail"></span>
+          </div>
+          <div class="ideco-sim-result-item">
+            <span class="label">申告する(総合課税・配当控除あり)</span>
+            <span class="value" id="haito-sim-sougou-total">—</span>
+            <span class="label" id="haito-sim-sougou-diff"></span>
+            <span class="label" id="haito-sim-sougou-detail"></span>
+          </div>
+          <div class="ideco-sim-result-item">
+            <span class="label">申告する(申告分離課税)</span>
+            <span class="value" id="haito-sim-bunri-total">—</span>
+            <span class="label" id="haito-sim-bunri-diff"></span>
+            <span class="label" id="haito-sim-bunri-detail"></span>
+          </div>
+        </div>
+        <p class="ideco-sim-result-note" id="haito-sim-note-minus" style="margin-bottom:12px" hidden>総合課税の所得税がマイナスになっているのは、配当控除が配当の分の所得税より大きく、給与など他の所得にかかる所得税も減る計算になるためです。マイナスの額がそのまま還付額になるわけではなく、配当から引かれた所得税も合わせて精算されます。</p>
+        <p class="ideco-sim-result-note" id="haito-sim-note-zero" style="margin-bottom:12px" hidden>課税所得を0円と入れた人へ: 所得控除が余っている場合は、余った分を配当からも引けるため、申告した時の税額はこの計算より少なくなることがあります。その額は、このツールでは計算できません。</p>
+        <p class="ideco-sim-result-note">所得税と住民税だけの概算で、どの方式がよいかを判定するものではありません。保険料・扶養・基礎控除の変化で、多い・少ないが逆になることもあります。<a href="#haitteinai">この計算に入っていないもの</a>を確認してください。</p>
+      </div>
+    </form>
+
+    <h2>課税所得ごとの税率の早見表(日本の会社の株の配当)</h2>
+    <p>総合課税を選んだ時に、配当に実質何%の税金がかかるかの目安です。申告しない場合と、損失のない申告分離課税は、どの所得でも20.315%です。</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="課税所得ごとの税率の早見表(横にスクロールできます)">
+    <table class="compare-table" style="min-width:0">
+      <thead><tr><th>課税所得(配当を含む)</th><th>総合課税</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">195万円未満</th><td>2.095%〜7.2%</td></tr>
+        <tr><th scope="row">195万〜330万円未満</th><td>7.2%</td></tr>
+        <tr><th scope="row">330万〜695万円未満</th><td>17.41%</td></tr>
+        <tr><th scope="row">695万〜900万円未満</th><td>20.473%</td></tr>
+        <tr><th scope="row">900万〜1,000万円</th><td>30.683%</td></tr>
+        <tr><th scope="row">1,000万超〜1,800万円未満</th><td>37.188%</td></tr>
+        <tr><th scope="row">1,800万〜4,000万円未満</th><td>44.335%</td></tr>
+        <tr><th scope="row">4,000万円以上</th><td>49.44%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="table-note">運営者の計算です。式は(所得税率−配当控除10%)×1.021+(住民税10%−配当控除2.8%)。課税所得1,000万円を超える部分の配当控除は、所得税5%・住民税1.4%です。195万円未満の幅は、配当控除を引ける所得税がどれだけあるかで変わります。配当で区分をまたぐ人は、上のツールで計算してください。</p>
+
+    <h2 id="houshiki">3つの方式の違い</h2>
+    <ul>
+      <li><strong>申告しない(申告不要)</strong>: 受け取る時に引かれた20.315%で終わります。</li>
+      <li><strong>総合課税</strong>: 給与などの所得と合わせて税額を計算します。日本の会社の株の配当などは、配当控除を使えます。売却損とは差し引けません。</li>
+      <li><strong>申告分離課税</strong>: 税率は20.315%で、配当控除はありません。上場株式等の売却損と差し引けます。</li>
+    </ul>
+    <p>申告する配当は、全額を総合課税か申告分離課税のどちらかにそろえます。住民税も、所得税の確定申告で選んだ方式と同じになります。確定申告で選んだ方式も、選ばなかった方式も、後から修正申告や更正の請求では変えられません。くわしくは<a href="../haito-shinkoku-fuyou-juminzei/">配当の「確定申告不要」と住民税の記事</a>にまとめています。</p>
+
+    <h2 id="haitteinai">この計算に入っていないもの</h2>
+    <ul>
+      <li><strong>国民健康保険料など</strong>: 申告した配当は、保険料の計算や、70歳以上の医療費の自己負担割合の判定に含まれます。減る税金より、増える保険料のほうが多くなることもあります。加入先の市区町村で確認してください。</li>
+      <li><strong>扶養・配偶者控除・住民税の非課税</strong>: 申告した配当は、合計所得金額に入ります。家族の扶養に入っている人は、家族の税金が増えることもあります。前年までの損を繰り越して差し引く場合、合計所得金額は差し引く前の額で数えます。会社の健康保険の扶養は基準が別なので、加入先に確認してください。</li>
+      <li><strong>ふるさと納税のワンストップ特例</strong>: 確定申告をすると、特例の申請は無効になります。申請した分も含めて、寄附金控除を申告書に書く必要があります。くわしくは<a href="../furusato-onestop-kabu-shinkoku/">ワンストップ特例と株の申告の記事</a>をご覧ください。</li>
+      <li><strong>使い切れていない所得控除</strong>: 給与などの所得より所得控除のほうが多い人は、余った控除を申告した配当から引けます。このツールは余りを計算しないので、総合課税も申告分離課税も、実際より多く表示されることがあります。</li>
+      <li><strong>基礎控除の変化</strong>: 令和8年分の所得税の基礎控除は、合計所得金額が489万円を超えると104万円から67万円に、655万円を超えると62万円に下がり、2,350万円を超えるとさらに下がります。配当を申告してこの境目を超える人は、上の計算より税額が増えます。申告分離課税では、今年の損は差し引いた後、繰り越した損は差し引く前の額で判定します。</li>
+      <li><strong>他の税額控除</strong>: 住宅ローン控除などがある人は、配当控除と合わせると引ききれない分が出て、実際の差が表示と変わることがあります。</li>
+      <li><strong>外国の税金</strong>: 外国株の配当に外国で引かれた税は計算していません。<a href="../gaikoku-zeigaku-koujo/">外国税額控除の記事</a>をご覧ください。</li>
+    </ul>
+    <p>発行済株式の3%以上を持つ大口株主等の配当、非上場株の配当、NISA口座の非課税の配当は対象外です。債券の利子と公社債投資信託の分配金も、配当所得ではなく利子所得なので対象外です。申告が必要かどうかから確かめたい人は、<a href="../kakutei-shinkoku-youhi-checker/">確定申告の要否チェッカー</a>をお使いください。</p>
+
+    <h2>計算のもとにした資料</h2>
+    <ul>
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1250.htm" target="_blank" rel="noopener">国税庁 No.1250 配当所得があるとき(配当控除)</a></li>
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1331.htm" target="_blank" rel="noopener">国税庁 No.1331 上場株式等の配当等に係る申告分離課税制度</a></li>
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" target="_blank" rel="noopener">国税庁 No.2260 所得税の税率</a></li>
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1199.htm" target="_blank" rel="noopener">国税庁 No.1199 基礎控除</a></li>
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1474.htm" target="_blank" rel="noopener">国税庁 No.1474 上場株式等に係る譲渡損失の損益通算及び繰越控除</a></li>
+      <li><a href="https://laws.e-gov.go.jp/law/332CO0000000043" target="_blank" rel="noopener">租税特別措置法施行令 第4条の4</a>(投資信託の区分)</li>
+      <li><a href="https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/zeikin/y-shizei/kojin-shiminzei-kenminzei/kojin-shiminzei-shosai/zeigakukoujoR8.html" target="_blank" rel="noopener">横浜市 税額控除(令和8年度課税以降)</a>(住民税の配当控除の率)</li>
+    </ul>
+    <p class="table-note">いずれも2026年12月26日に確認しました。</p>
+
+    <div class="disclaimer-box">
+      <strong>免責事項</strong>: このツールは制度の理解のための試算で、税務相談・投資助言ではありません。課税所得は所得税と住民税で同じ、住民税の所得割は一律10%と仮定し、端数処理を省いています。実際の税額とは差が出ます。入力した数字は端末の中だけで計算し、送信も保存もしません。閲覧したページや、計算した回数などは、アクセス解析で集めます(<a href="../privacy/">プライバシーポリシー</a>)。申告の判断は、国税庁の確定申告書等作成コーナー、税務署、税理士などで確認してください。本文にアフィリエイトリンクはありません(サイト共通の扱いは<a href="../disclaimer/">運営方針</a>をご覧ください)。
+    </div>
+
+    <div class="share-row">
+      <span class="share-label">このツールが参考になったら</span>
+      <a class="share-btn" href="https://twitter.com/intent/tweet?text=%E9%85%8D%E5%BD%93%E3%81%AE%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%E2%80%94%E2%80%94%E7%94%B3%E5%91%8A%E3%81%99%E3%82%8B%E3%83%BB%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E3%80%81%E7%A8%8E%E9%A1%8D%E3%81%8C%E3%81%84%E3%81%8F%E3%82%89%E9%81%95%E3%81%86%E3%81%8B%E3%82%92%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B&url=https%3A//uuhai0625.github.io/invest-meisou-notes/haito-shinkoku-simulator/" target="_blank" rel="noopener">Xでシェア</a>
+    </div>
+    <div class="related-articles" id="related-articles"></div>
+  </div>
+
+  <a class="back-link" href="../">一覧に戻る</a>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 uuhai0625 / 資産形成の瞑想ノート — <a href="../profile/">運営者について</a> — <a href="https://x.com/uuhai0625" target="_blank" rel="noopener">X (@uuhai0625)</a> — <a href="../rss.xml">RSS</a> — <a href="../disclaimer/">免責事項・運営方針</a> — <a href="../privacy/">プライバシーポリシー</a></p>
+  </div>
+</footer>
+
+<script src="../header.js" defer></script>
+<script src="../ga.js"></script>
+<script src="../articles-data.js"></script>
+<script src="../related-articles.js" defer></script>
+<script src="../feedback.js?v=2" defer></script>
+<script src="simulator.js?v=1" defer></script>
+</body>
+</html>
