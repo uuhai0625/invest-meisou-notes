@@ -24,12 +24,12 @@
 <meta name="twitter:image" content="https://uuhai0625.github.io/invest-meisou-notes/images/eyecatch/kakutei-shinkoku-youhi-checker.jpg">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📓</text></svg>">
-<meta name="theme-color" content="#f4efe1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1c20" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161a18" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=79">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=80">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,7 +59,7 @@
 .checker-page .checker-group h3 { margin: 28px 0 6px; font-size: 1.02rem; }
 .checker-page .checker-note { margin: 0 0 10px; font-size: 0.86rem; color: var(--ink-sub); }
 .checker-page .checker-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.checker-page .checker-item { margin: 0; padding: 14px 16px; background: var(--bg-warm); border: 1px solid var(--line); border-radius: 8px; }
+.checker-page .checker-item { margin: 0; padding: 14px 16px; background: var(--bg-warm); border: 1px solid var(--line); border-radius: var(--radius); }
 .checker-page .checker-item h4 { margin: 0 0 6px; font-size: 0.95rem; }
 .checker-page .checker-item p { margin: 0 0 8px; font-size: 0.9rem; line-height: 1.75; }
 .checker-page .checker-src { margin: 8px 0 0; font-size: 0.84rem; color: var(--ink-sub); }
@@ -75,7 +75,7 @@
 .checker-page .quiz-option[aria-pressed="true"] { background: var(--navy-soft); border-color: var(--navy); color: var(--navy); font-weight: 700; }
 .checker-page .quiz-option[aria-pressed="true"]::before { content: "\2713  "; content: "\2713  " / ""; }
 .checker-page .quiz-question h2:focus { outline: none; }
-.checker-back-btn { display: block; margin: 16px auto 0; padding: 12px 18px; min-height: 44px; background: none; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-sub); font-family: inherit; font-size: 0.86rem; cursor: pointer; }
+.checker-back-btn { display: block; margin: 16px auto 0; padding: 12px 18px; min-height: 44px; background: none; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink-sub); font-family: inherit; font-size: 0.86rem; cursor: pointer; }
 .checker-page .quiz-retry-btn { padding: 12px 16px; }
 </style>
 </head>
@@ -84,9 +84,10 @@
 
 <header class="site-header">
   <div class="wrap site-header-inner">
-    <a class="site-header-logo" href="../">資産形成の<span class="accent">瞑想ノート</span></a>
+    <a class="site-header-logo" href="../">資産形成の瞑想ノート<small>個人運営</small></a>
     <nav class="site-header-nav" aria-label="カテゴリ">
-      <a href="../toushi-guide/">ガイド</a>
+      <a href="../toushi-guide/">目的から探す</a>
+      <a href="../#tools">計算ツール</a>
       <a href="../category/ippan/">一般知識</a>
       <a href="../category/fudousan/">不動産</a>
       <a href="../category/nikki/">投資日記</a>
@@ -114,9 +115,6 @@
     <p class="meta">最終更新: 2026年12月24日(令和8年分の資料の公開状況を更新)</p>
   </div>
 
-  <figure class="article-eyecatch">
-    <img src="../images/eyecatch/kakutei-shinkoku-youhi-checker.jpg" alt="クリーム色の背景に、チェックボックスが縦に3つ並び、金色の四角の中に紺色のチェックマークがあり、右に紺色の細い線が続く。下に紺色の細い横線が1本ある" width="1200" height="675">
-  </figure>
 
   <div class="article-body">
     <div class="disclaimer-box" style="margin-top:0;">

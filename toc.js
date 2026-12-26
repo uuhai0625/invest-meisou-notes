@@ -67,6 +67,14 @@
 
     mobileContainer.appendChild(toggle);
     mobileContainer.appendChild(mobileNav);
+
+    // スマホでは答えを先に見せるため、目次は要点の後ろ(なければ見出しの後ろ)へ移す
+    var summary = Array.prototype.find.call(document.querySelectorAll(".article-body > .plain-summary"), function (el) {
+      var label = el.querySelector(".label");
+      return label && /^(先に要点|ひとこと)/.test(label.textContent.trim());
+    });
+    var anchor = summary || document.querySelector(".article-header");
+    if (anchor) anchor.insertAdjacentElement("afterend", mobileContainer);
   }
 
   if (desktopLinks.length && "IntersectionObserver" in window) {

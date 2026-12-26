@@ -24,12 +24,12 @@
 <meta name="twitter:image" content="https://uuhai0625.github.io/invest-meisou-notes/images/og-image.png">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📓</text></svg>">
-<meta name="theme-color" content="#f4efe1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1c20" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161a18" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=79">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=80">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,18 +47,16 @@
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5128601654376423"
      crossorigin="anonymous"></script>
-<style>
-.situation-section .category-chips a { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; }
-</style>
 </head>
 <body>
 <a class="skip-link" href="#main">本文へ</a>
 
 <header class="site-header">
   <div class="wrap site-header-inner">
-    <a class="site-header-logo" href="./">資産形成の<span class="accent">瞑想ノート</span></a>
+    <a class="site-header-logo" href="./">資産形成の瞑想ノート<small>個人運営</small></a>
     <nav class="site-header-nav" aria-label="カテゴリ">
-      <a href="./toushi-guide/">ガイド</a>
+      <a href="./toushi-guide/">目的から探す</a>
+      <a href="./#tools">計算ツール</a>
       <a href="./category/ippan/">一般知識</a>
       <a href="./category/fudousan/">不動産</a>
       <a href="./category/nikki/">投資日記</a>
@@ -76,95 +74,94 @@
   </div>
 </header>
 
-<header class="hero">
+<section class="top-intro">
   <div class="wrap">
-    <h1 class="site-logo">資産形成の<span class="accent">瞑想ノート</span></h1>
-    <p class="site-tagline">答えを出すためではなく、考えるための足場として。<br>一般知識の整理と、事後報告の投資日記。</p>
-  </div>
-</header>
 
-<section class="pickup-section">
-  <div class="wrap">
-    <p class="section-label">はじめての方へ</p>
-    <p class="pickup-lead">投資がはじめての方は、この6本を上から順に読むと流れがつかめます。</p>
-    <div class="pickup-grid">
-      <a class="pickup-card" href="toushi-hajimeru-junban/">
-        <img src="images/eyecatch/thumb/toushi-hajimeru-junban.jpg" alt="" width="400" height="225" loading="lazy">
-        <span class="pickup-card-title">投資を始める前に、決めておくこと——順番だけ、静かに整理する</span>
-      </a>
-      <a class="pickup-card" href="seikatsu-bouei-shikin/">
-        <img src="images/eyecatch/thumb/seikatsu-bouei-shikin.jpg" alt="" width="400" height="225" loading="lazy">
-        <span class="pickup-card-title">生活防衛資金、いくら・どこに置くか——家族構成別に考える</span>
-      </a>
-      <a class="pickup-card" href="kakei-katachi-toushi-kangaekata/">
-        <img src="images/eyecatch/thumb/kakei-katachi-toushi-kangaekata.jpg" alt="" width="400" height="225" loading="lazy">
-        <span class="pickup-card-title">投資を始める考え方は、家計の「形」で変わる</span>
-      </a>
-      <a class="pickup-card" href="nisa-ideco-hikaku/">
-        <img src="images/eyecatch/thumb/nisa-ideco-hikaku.jpg" alt="" width="400" height="225" loading="lazy">
-        <span class="pickup-card-title">新NISAとiDeCo、どこが違うのか</span>
-      </a>
-      <a class="pickup-card" href="toushi-yougo-shu/">
-        <img src="images/eyecatch/thumb/toushi-yougo-shu.jpg" alt="" width="400" height="225" loading="lazy">
-        <span class="pickup-card-title">投資まわりの用語集</span>
-      </a>
-      <a class="pickup-card" href="shoken-koza-hikaku/">
-        <img src="images/eyecatch/thumb/shoken-koza-hikaku.jpg" alt="" width="400" height="225" loading="lazy">
-        <span class="pickup-card-title"><span class="pr-badge">広告を含む</span>証券口座はどう選ぶか</span>
-      </a>
+    <h1 class="top-lead">NISA・iDeCo・株の税金、自分の場合を確かめる。</h1>
+    <p class="top-note">国税庁・金融庁などの公表資料をもとに、制度と手続きを整理する個人サイトです。特定の銘柄や商品の売買は勧めません。</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="index-h">
+  <h2 class="sr-only" id="index-h">知りたいことから探す</h2>
+  <div class="form-table">
+    <div class="form-row">
+      <h3>確定申告</h3>
+      <ul>
+        <li><a href="kakutei-shinkoku-youhi-checker/">自分は確定申告が必要?</a></li>
+        <li><a href="haito-shinkoku-fuyou-juminzei/">配当を申告しないと、住民税はどうなる?</a></li>
+        <li><a href="jouto-sonshitsu-kurikoshi-kojo/">売却損を来年に繰り越すには?</a></li>
+        <li><a href="tokutei-koza-nenkan-torihiki/">特定口座の年間取引報告書の見方は?</a></li>
+        <li><a href="gaikoku-zeigaku-koujo/">米国株の配当で引かれた税は戻る?</a></li>
+        <li><a href="furusato-onestop-kabu-shinkoku/">ふるさと納税のワンストップ特例はどうなる?</a></li>
+        <li class="row-all"><a href="toushi-guide/#tax">確定申告の記事をすべて見る</a></li>
+      </ul>
+    </div>
+    <div class="form-row">
+      <h3>NISA</h3>
+      <ul>
+        <li><a href="nisa-nenmatsu-kaitsuke/">年内の買付けはいつまで?</a></li>
+        <li><a href="nisa-waku-nokori/">今年はあといくら買える?</a></li>
+        <li><a href="nisa-uridashi-tetsuzuki/">売った後、枠はいつ戻る?</a></li>
+        <li><a href="nisa-haito-uketori-houshiki/">配当に税金がかかる受取方式は?</a></li>
+        <li><a href="nisa-kinyuukikan-henkou/">金融機関を変えるには?</a></li>
+        <li><a href="nisa-shoken-souzoku/">親のNISAを相続したら?</a></li>
+        <li class="row-all"><a href="toushi-guide/#using">NISAの記事をすべて見る</a></li>
+      </ul>
+    </div>
+    <div class="form-row">
+      <h3>iDeCo</h3>
+      <ul>
+        <li><a href="ideco-setsuzei-simulator/">税金はいくら軽くなる?</a></li>
+        <li><a href="ideco-2026-12-kaisei/">掛金の上限はいくらになった?</a></li>
+        <li><a href="ideco-nenmatsu-chosei/">年末調整ではどこに書く?</a></li>
+        <li><a href="ideco-uketori-houhou/">一時金と年金、受け取り方の違いは?</a></li>
+        <li class="row-all"><a href="toushi-guide/#using">iDeCoの記事をすべて見る</a></li>
+      </ul>
+    </div>
+    <div class="form-row">
+      <h3>これから始める</h3>
+      <ul>
+        <li><a href="toushi-hajimeru-junban/">始める前に決めておくことは?</a></li>
+        <li><a href="seikatsu-bouei-shikin/">生活防衛資金はいくら・どこに置く?</a></li>
+        <li><a href="kakei-katachi-toushi-kangaekata/">家計の形で考え方はどう変わる?</a></li>
+        <li><a href="nisa-ideco-hikaku/">新NISAとiDeCoはどこが違う?</a></li>
+        <li><a href="toushi-yougo-shu/">用語の意味を調べる</a></li>
+        <li><a href="shoken-koza-hikaku/"><span class="pr-badge">広告を含む</span> 証券口座はどう選ぶ?</a></li>
+        <li class="row-all"><a href="toushi-guide/#start">始める前の記事をすべて見る</a></li>
+      </ul>
+    </div>
+    <div class="form-row">
+      <h3>相場とお金の置き場所</h3>
+      <ul>
+        <li><a href="souba-hendou-kakunin/">相場が下がったら何を確かめる?</a></li>
+        <li><a href="nichigin-riage-yokin-loan/">利上げで預金と住宅ローンはどうなる?</a></li>
+        <li><a href="kojinmuke-kokusai/">個人向け国債は置き場所になる?</a></li>
+        <li><a href="gaika-shisan-kiso/">外貨・ドル建て資産の違いは?</a></li>
+        <li class="row-all"><a href="toushi-guide/#money">相場・お金の置き場所の記事をすべて見る</a></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section class="pickup-section situation-section">
-  <div class="wrap">
-    <p class="section-label">状況から探す</p>
-    <p class="pickup-lead">すでに投資をしている方も、いまの状況に近いところから記事を探せます。<a href="toushi-guide/">状況別のガイドを見る</a></p>
-    <nav class="category-chips" aria-label="状況から探す">
-      <a href="toushi-guide/#start">これから始める</a>
-      <a href="toushi-guide/#using">NISA・iDeCoを使っている</a>
-      <a href="toushi-guide/#tax">株・配当の確定申告</a>
-      <a href="toushi-guide/#money">相場・お金の置き場所</a>
-    </nav>
-  </div>
-</section>
-
-<section class="promise-block">
-  <div class="wrap promise-grid">
-    <div class="promise-item">
-      <span class="promise-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>
-      <p>特定の銘柄・商品の<br>売買は勧めません</p>
-    </div>
-    <div class="promise-item">
-      <span class="promise-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
-      <p>一般知識・比較・読み方の<br>整理と、事後報告の日記</p>
-    </div>
-    <div class="promise-item">
-      <span class="promise-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
-      <p>数字の根拠・出典を<br>明記します</p>
-    </div>
-  </div>
-</section>
-
-<section class="about-section">
-  <div class="wrap">
-    <p>
-      日本株・米国株・仮想通貨・不動産にまつわる一般的な知識や比較、実在の企業や暗号資産を例にした「読み方」の整理と、著者自身の投資判断をあとから振り返る日記を並べています。
-    </p>
-    <div class="author-badge">
-      <span class="author-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
-      <p class="author-note">
-        運営者: うーはい(<a href="https://x.com/uuhai0625" target="_blank" rel="noopener">@uuhai0625</a>)。平日は会社員として働きながら、休日に生成AIを使った副業や資産形成をひとりで調べている、いち個人です。金融の専門家ではないので、断定的な言い方はできるだけ避け、生成AIで下書きを作ったうえで、自分で調べて確認できたことを書くようにしています。<a href="profile/">プロフィールを詳しく見る →</a>
-      </p>
-    </div>
-    <p class="disclaimer-note">
-      本サイトの記事は一般的な情報提供・個人の記録を目的としたものであり、特定の金融商品・銘柄・不動産の売買を推奨するものではありません。投資に関する最終的な判断は、ご自身の責任において行ってください。
-    </p>
-  </div>
+<section class="wrap" id="tools" aria-labelledby="tools-h">
+  <h2 class="top-h2" id="tools-h">計算ツール</h2>
+  <table class="tool-table">
+    <thead><tr><th scope="col">分かること</th><th scope="col">入れるもの</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="haito-shinkoku-simulator/">配当を申告する・しないの税額の差</a></th><td>配当の額、課税所得、売却損</td></tr>
+      <tr><th scope="row"><a href="kakutei-shinkoku-youhi-checker/">確定申告が必要か</a></th><td>選択式の質問</td></tr>
+      <tr><th scope="row"><a href="nisa-waku-nokori/">NISAの残り枠と、売却後に戻る枠</a></th><td>いまの簿価、今年の買付額と売却額</td></tr>
+      <tr><th scope="row"><a href="ideco-setsuzei-simulator/">iDeCoで軽くなる税額</a></th><td>掛金、所得</td></tr>
+      <tr><th scope="row"><a href="tsumitate-fukuri-simulator/">積立の元本と評価額</a></th><td>毎月の額、年数、仮の年利</td></tr>
+      <tr><th scope="row"><a href="torikuzushi-simulator/">資産を取り崩すと何年もつか</a></th><td>資産額、毎月の取り崩し額、仮の年利</td></tr>
+      <tr><th scope="row"><a href="toushin-cost-keisan/">信託報酬の差が将来いくらになるか</a></th><td>2つの信託報酬、毎月の額、年数</td></tr>
+    </tbody>
+  </table>
 </section>
 
 <main id="main" class="wrap">
-  <p class="section-label">記事一覧</p>
+  <h2 class="top-h2" id="articles-h">記事一覧</h2>
   <nav class="category-chips" aria-label="カテゴリから探す">
     <a href="category/ippan/">一般知識<span class="chip-count">51</span></a>
     <a href="category/kigyou/">企業分析<span class="chip-count">15</span></a>
@@ -987,6 +984,24 @@
   </div>
   <p class="no-results-note" id="no-results-note">該当する記事が見つかりませんでした。検索語を変えるか、フィルタを「すべて」に戻してお試しください。</p>
 </main>
+
+<section class="about-section">
+  <div class="wrap">
+    <h2 class="top-h2">このサイトについて</h2>
+    <p>
+      日本株・米国株・仮想通貨・不動産にまつわる一般的な知識や比較、実在の企業や暗号資産を例にした「読み方」の整理と、著者自身の投資判断をあとから振り返る日記を並べています。
+    </p>
+    <div class="author-badge">
+      <span class="author-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+      <p class="author-note">
+        運営者: うーはい(<a href="https://x.com/uuhai0625" target="_blank" rel="noopener">@uuhai0625</a>)。平日は会社員として働きながら、休日に生成AIを使った副業や資産形成をひとりで調べている、いち個人です。金融の専門家ではないので、断定的な言い方はできるだけ避け、生成AIで下書きを作ったうえで、自分で調べて確認できたことを書くようにしています。<a href="profile/">プロフィールを詳しく見る →</a>
+      </p>
+    </div>
+    <p class="disclaimer-note">
+      本サイトの記事は一般的な情報提供・個人の記録を目的としたものであり、特定の金融商品・銘柄・不動産の売買を推奨するものではありません。投資に関する最終的な判断は、ご自身の責任において行ってください。
+    </p>
+  </div>
+</section>
 
 <footer class="site-footer">
   <div class="wrap">

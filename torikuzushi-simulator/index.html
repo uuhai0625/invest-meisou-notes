@@ -24,12 +24,12 @@
 <meta name="twitter:image" content="https://uuhai0625.github.io/invest-meisou-notes/images/eyecatch/torikuzushi-simulator.jpg">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📓</text></svg>">
-<meta name="theme-color" content="#f4efe1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1c20" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161a18" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=79">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=80">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +62,7 @@
      crossorigin="anonymous"></script>
 <style>
 .fs-page .fs-card h2 { margin-top: 36px; }
-.fs-page .fs-error { margin: 12px 0 0; padding: 10px 12px; border: 1px solid #b4472c; border-radius: 8px; font-size: 0.9rem; line-height: 1.7; }
+.fs-page .fs-error { margin: 12px 0 0; padding: 10px 12px; border: 1px solid #b4472c; border-radius: var(--radius); font-size: 0.9rem; line-height: 1.7; }
 .fs-page .ideco-sim-row { margin-bottom: 20px; }
 .fs-page .ideco-sim-row .ideco-sim-field { margin-bottom: 0; }
 .fs-page .ideco-sim-card > .ideco-sim-field:last-of-type { margin-bottom: 20px; }
@@ -77,7 +77,7 @@
 .fs-page .fs-legend span::before { content: ""; display: inline-block; width: 22px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 3px solid var(--gold-text); }
 .fs-page .fs-legend span.p::before { border-top: 3px dashed var(--ink-sub); }
 .fs-page .fs-legend span.z::before { border-top: 2px dotted var(--ink-faint); }
-.fs-page .fs-nisa { margin: 18px 0 0; padding: 14px 16px; background: var(--bg-warm); border: 1px solid var(--line); border-radius: 8px; }
+.fs-page .fs-nisa { margin: 18px 0 0; padding: 14px 16px; background: var(--bg-warm); border: 1px solid var(--line); border-radius: var(--radius); }
 .fs-page .fs-nisa h3 { margin: 0 0 6px; font-size: 1rem; }
 .fs-page .fs-nisa ul { margin: 0; padding-left: 1.2em; font-size: 0.92rem; line-height: 1.8; }
 .fs-page .fs-nisa p { margin: 8px 0 0; font-size: 0.88rem; line-height: 1.7; color: var(--ink-sub); }
@@ -110,9 +110,10 @@
 
 <header class="site-header">
   <div class="wrap site-header-inner">
-    <a class="site-header-logo" href="../">資産形成の<span class="accent">瞑想ノート</span></a>
+    <a class="site-header-logo" href="../">資産形成の瞑想ノート<small>個人運営</small></a>
     <nav class="site-header-nav" aria-label="カテゴリ">
-      <a href="../toushi-guide/">ガイド</a>
+      <a href="../toushi-guide/">目的から探す</a>
+      <a href="../#tools">計算ツール</a>
       <a href="../category/ippan/">一般知識</a>
       <a href="../category/fudousan/">不動産</a>
       <a href="../category/nikki/">投資日記</a>
@@ -141,9 +142,6 @@
     <p class="meta">2026年11月24日</p>
   </div>
 
-  <figure class="article-eyecatch">
-    <img src="../images/eyecatch/torikuzushi-simulator.jpg" alt="紺色の水平線の上で、金色の線が右へゆるやかに下がっていく、抽象的なイメージ図(実際の成果を示すものではありません)" width="1200" height="675" loading="eager">
-  </figure>
 
   <div class="article-body">
     <div class="disclaimer-box" style="margin-top:0;">
