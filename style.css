@@ -1966,8 +1966,8 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
 }
 
 /* ---- 「物足りない」への足し(2026-12-27): 方眼の地・書類の線画・項目のアイコン ---- */
-:root { --grid-line: rgba(23, 86, 63, 0.07); }
-@media (prefers-color-scheme: dark) { :root { --grid-line: rgba(140, 200, 170, 0.07); } }
+:root { --grid-line: rgba(23, 86, 63, 0.07); --art-mint: #bfe3d0; --art-coin: #c98a3c; }
+@media (prefers-color-scheme: dark) { :root { --grid-line: rgba(140, 200, 170, 0.07); --art-mint: #2f4f41; --art-coin: #b98140; } }
 .top-intro, .article-header {
   background-color: var(--bg-warm);
   background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
@@ -1975,12 +1975,12 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
 }
 .top-intro { margin-bottom: 32px; padding: 44px 0; border-bottom: 1px solid var(--line); }
 .top-intro .wrap { position: relative; }
-.top-art { position: absolute; right: 24px; top: 50%; width: 330px; height: auto; transform: translateY(-50%); }
-.top-art .a-paper { fill: var(--bg); stroke: var(--navy); stroke-width: 2; }
-.top-art .a-fill { fill: var(--bg-warm); }
-.top-art .a-line { fill: none; stroke: var(--navy); stroke-width: 1.5; }
-.top-art .a-ink { fill: none; stroke: var(--gold); stroke-width: 4; }
-.top-art .a-key { fill: var(--gold); }
+.top-art { position: absolute; right: 24px; top: 50%; width: 260px; height: auto; transform: translateY(-50%); }
+.top-art .a-sheet { fill: var(--bg); }
+.top-art .a-mint { fill: var(--art-mint); }
+.top-art .a-out { fill: var(--navy); }
+.top-art .a-ink { stroke: var(--art-coin); stroke-width: 3; stroke-linecap: round; }
+.top-art .a-key { fill: var(--art-coin); }
 .top-intro .top-lead, .top-intro .top-note { max-width: min(40em, calc(100% - 370px)); }
 .top-intro .top-lead { font-size: 2rem; }
 .form-row > h3 { display: flex; align-items: flex-start; gap: 10px; }
@@ -1995,7 +1995,7 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
 @media (max-width: 700px) {
   .top-intro { margin-bottom: 20px; padding: 24px 0; }
   .top-intro .top-lead { font-size: 1.4rem; }
-  .top-art { display: block; position: static; width: 190px; margin: 0 0 12px; transform: none; }
+  .top-art { display: block; position: static; width: 144px; margin: 0 0 12px; transform: none; }
   .row-icon { width: 22px; height: 22px; }
   .article-header { padding: 14px 14px 12px; }
 }
