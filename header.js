@@ -12,4 +12,10 @@
       }
     });
   }
+  // 横に送るメニューで、今いるカテゴリが画面の外に隠れないようにする
+  var nav = document.querySelector('.site-header-nav');
+  var current = nav && nav.querySelector('.active, [aria-current]');
+  if (current && nav.scrollWidth > nav.clientWidth) {
+    nav.scrollLeft += current.getBoundingClientRect().left - nav.getBoundingClientRect().left - 24;
+  }
 })();

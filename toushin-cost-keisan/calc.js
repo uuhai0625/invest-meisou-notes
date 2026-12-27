@@ -219,7 +219,7 @@
     if (xt.length > 1 && years - xt[xt.length - 1] < xs / 2) { xt.pop(); }
     xt.push(years);
     for (i = 0; i < xt.length; i++) {
-      svg += '<text class="fs-axis" x="' + X(xt[i]).toFixed(1) + '" y="' + (H - 16) + '" text-anchor="middle">' + xt[i] + "年</text>";
+      svg += '<text class="fs-axis" x="' + X(xt[i]).toFixed(1) + '" y="' + (H - 16) + '" text-anchor="' + (i === xt.length - 1 ? "end" : "middle") + '">' + xt[i] + "年</text>";
     }
     svg += '<path class="fs-line-b" d="' + path("b") + '" fill="none"/>';
     svg += '<path class="fs-line-a" d="' + path("a") + '" fill="none"/>';

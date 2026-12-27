@@ -21,13 +21,13 @@
 
   var css = document.createElement('style');
   css.textContent =
-    '.fb-box{margin:40px 0 8px;padding:18px 20px;border:1px solid var(--navy-soft,rgba(46,60,88,.08));border-left:3px solid var(--gold,#9a4a2e);border-radius:6px;background:var(--navy-soft,rgba(46,60,88,.08))}' +
+    '.fb-box{margin:40px 0 8px;padding:18px 20px;border:1px solid var(--line,#b9cfc3);border-radius:2px;background:none}' +
     '.fb-q{margin:0 0 10px;font-weight:700}' +
     '.fb-q:focus{outline:none}' +
     '.fb-btns{display:flex;flex-wrap:wrap;gap:10px}' +
-    '.fb-btns button{min-height:44px;padding:8px 16px;font:inherit;color:inherit;background:transparent;border:1px solid var(--navy,#2e3c58);border-radius:6px;cursor:pointer}' +
-    '.fb-btns button:hover{background:var(--navy-soft,rgba(46,60,88,.08))}' +
-    '.fb-btns button:focus-visible{outline:2px solid var(--navy,#2e3c58);outline-offset:2px}' +
+    '.fb-btns button{min-height:44px;padding:8px 16px;font:inherit;color:inherit;background:transparent;border:1px solid var(--navy,#17563f);border-radius:2px;cursor:pointer}' +
+    '.fb-btns button:hover{background:var(--navy-soft,#edf5f0)}' +
+    '.fb-btns button:focus-visible{outline:2px solid var(--navy,#17563f);outline-offset:2px}' +
     '.fb-msg{margin:10px 0 0;font-size:.95em}' +
     '.fb-msg a{text-decoration:underline}';
   document.head.appendChild(css);

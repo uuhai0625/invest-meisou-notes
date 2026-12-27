@@ -172,9 +172,9 @@
     if (document.fonts && document.fonts.load) {
       var finalScore = state.score, finalTitle = type.title;
       Promise.all([
-        document.fonts.load("500 28px 'Noto Sans JP'"),
-        document.fonts.load("700 34px 'Noto Sans JP'"),
-        document.fonts.load("900 64px 'Zen Kaku Gothic New'")
+        document.fonts.load("400 28px 'BIZ UDPGothic'"),
+        document.fonts.load("700 34px 'BIZ UDPGothic'"),
+        document.fonts.load("700 64px 'BIZ UDPGothic'")
       ]).then(function () { drawShareCard(finalScore, finalTitle); }).catch(function () {});
     }
 
@@ -189,28 +189,28 @@
     var w = canvas.width, h = canvas.height;
 
     // background
-    ctx.fillStyle = "#f4efe1";
+    ctx.fillStyle = "#ffffff";
     ctx.fillRect(0, 0, w, h);
 
     // subtle top accent bar
-    ctx.fillStyle = "#9a4a2e";
+    ctx.fillStyle = "#17563f";
     ctx.fillRect(0, 0, w, 10);
 
     ctx.textAlign = "center";
-    ctx.fillStyle = "#565a6b";
-    ctx.font = "500 28px 'Noto Sans JP', sans-serif";
+    ctx.fillStyle = "#46534c";
+    ctx.font = "400 28px 'BIZ UDPGothic', sans-serif";
     ctx.fillText("投資まわりの基礎知識クイズ", w / 2, 110);
 
-    ctx.fillStyle = "#9a4a2e";
-    ctx.font = "900 64px 'Zen Kaku Gothic New', sans-serif";
+    ctx.fillStyle = "#17563f";
+    ctx.font = "700 64px 'BIZ UDPGothic', sans-serif";
     ctx.fillText(typeTitle, w / 2, 280);
 
-    ctx.fillStyle = "#1c1e26";
-    ctx.font = "700 34px 'Noto Sans JP', sans-serif";
+    ctx.fillStyle = "#1b2420";
+    ctx.font = "700 34px 'BIZ UDPGothic', sans-serif";
     ctx.fillText(score + " / " + QUESTIONS.length + " 問正解", w / 2, 360);
 
     // decorative dots
-    ctx.fillStyle = "#36497e";
+    ctx.fillStyle = "#17563f";
     var dotCount = QUESTIONS.length;
     var dotSpacing = 66;
     var dotStartX = w / 2 - ((dotCount - 1) * dotSpacing) / 2;
@@ -219,18 +219,18 @@
       var cx = dotStartX + i * dotSpacing;
       ctx.arc(cx, 430, 14, 0, Math.PI * 2);
       if (i < score) { ctx.fill(); } else {
-        ctx.strokeStyle = "#36497e";
+        ctx.strokeStyle = "#17563f";
         ctx.lineWidth = 2;
         ctx.stroke();
       }
     }
 
-    ctx.fillStyle = "#676b74";
-    ctx.font = "500 24px 'Noto Sans JP', sans-serif";
+    ctx.fillStyle = "#46534c";
+    ctx.font = "400 24px 'BIZ UDPGothic', sans-serif";
     ctx.fillText("資産形成の瞑想ノート", w / 2, 540);
 
-    ctx.fillStyle = "#888c99";
-    ctx.font = "500 18px 'Noto Sans JP', sans-serif";
+    ctx.fillStyle = "#5a675f";
+    ctx.font = "400 18px 'BIZ UDPGothic', sans-serif";
     ctx.fillText("※知識テストの結果です。投資診断・投資助言ではありません", w / 2, 575);
   }
 

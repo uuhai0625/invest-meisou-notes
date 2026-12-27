@@ -183,7 +183,6 @@ h1, h2, h3, .heading-font {
 }
 .kigyou-company-search {
   min-width: 240px;
-  outline: none;
 }
 .kigyou-company-search::placeholder { color: var(--ink-faint); }
 .kigyou-no-results {
@@ -211,7 +210,6 @@ h1, h2, h3, .heading-font {
   font-weight: 700;
   cursor: pointer;
   text-align: left;
-  scroll-margin-top: 84px;
 }
 .kigyou-group-header:first-child { margin-top: 0; }
 .kigyou-group-header:hover { border-color: var(--navy); }
@@ -349,11 +347,13 @@ h1, h2, h3, .heading-font {
 }
 
 /* ---- 見出しジャンプ先が固定ヘッダーに隠れないようにする(2026-09-19サイトレビュー) ----
-   固定ヘッダー高は約65px(701px以上)。700px以下ではヘッダーを固定しないので余白は小さくてよい */
-.article-body h2, .article-body h3 { scroll-margin-top: 88px; }
-@media (max-width: 700px) {
-  .article-body h2, .article-body h3 { scroll-margin-top: 16px; }
+   固定ヘッダー高は約62px(900px以上)。899px以下ではヘッダーを固定しないので余白は小さくてよい。
+   ページ内のどの飛び先・フォーカスにも効くよう、要素ごとでなくページ全体に付ける */
+html { scroll-padding-top: 80px; }
+@media (max-width: 899px) {
+  html { scroll-padding-top: 16px; }
 }
+[hidden] { display: none !important; } /* 欄のgrid指定が、隠した入力欄を出してしまうのを防ぐ */
 
 /* ---- 執筆者・AI利用の明示(記事冒頭、2026-09-19) ---- */
 .byline-note {
@@ -1231,13 +1231,13 @@ a[rel~="sponsored"].affiliate-cta::after,
 .quiz-option:hover:not(:disabled) { border-color: var(--navy); }
 .quiz-option:disabled { cursor: default; }
 .quiz-option.is-correct {
-  background: rgba(46,60,88, 0.1);
+  background: var(--bg-warm);
   border-color: var(--navy);
   color: var(--navy);
   font-weight: 700;
 }
 .quiz-option.is-wrong {
-  background: rgba(239, 125, 63, 0.22);
+  background: rgba(143, 82, 0, 0.14);
   border-color: var(--gold);
   color: var(--gold-text);
   font-weight: 700;
@@ -1514,8 +1514,8 @@ a[rel~="sponsored"].affiliate-cta::after,
   font-family: inherit;
 }
 .site-header-search-panel input:focus { outline: 2px solid var(--navy); outline-offset: 1px; }
-@media (max-width: 700px) {
-  /* 2段(ロゴ+ナビ)のヘッダーが110〜151pxあり、固定だと画面の1〜2割を常に占めるため、700px以下では固定しない */
+@media (max-width: 899px) {
+  /* 2段(ロゴ+ナビ)のヘッダーが110〜151pxあり、固定だと画面の1〜2割を常に占めるため、1段に入らない899px以下では固定しない */
   .site-header { position: static; }
   .site-header-nav { order: 3; width: 100%; overflow-x: auto; flex-wrap: nowrap; gap: 6px; margin-left: 0; padding-top: 0; }
   .site-header-nav { scrollbar-width: none; }
@@ -1746,10 +1746,11 @@ a[rel~="sponsored"].affiliate-cta::after,
 }
 
 @media (prefers-color-scheme: dark) {
-  /* 固定色の藍の円がダーク背景に沈むため、縁取りで輪郭を保つ */
-  .viewpoint-circle svg circle { stroke: rgba(142, 160, 201, 0.55); stroke-width: 1.5; }
+  /* 固定色の緑の円がダーク背景に沈むため、縁取りで輪郭を保つ */
+  .viewpoint-circle svg circle { stroke: rgba(140, 200, 170, 0.55); stroke-width: 1.5; }
 }
 
+/* ここから下が今の見た目。見た目を直す時は、上の古い規則でなくここから下を直す(上は後ろの同じ指定に負ける) */
 /* ==== v3 帳票型(2026-12-27) ==================================================
    書類の「欄」(左=見出し、右=中身)を、索引・要点・入力・表で共通に使う。
    飾りの絵・角丸カード・影は使わない。 */
@@ -1761,7 +1762,6 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
 .site-header { border-bottom: 2px solid var(--line-strong); }
 .site-header-inner { padding-top: 12px; padding-bottom: 12px; }
 .site-header-logo { font-size: 1rem; }
-.site-header-logo .accent { color: inherit; }
 .site-header-logo small { margin-left: 8px; color: var(--ink-sub); font-size: 0.78rem; font-weight: 400; }
 .site-header-nav a { color: var(--ink); }
 
@@ -1873,7 +1873,7 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
 .ideco-sim-card > :not(.ideco-sim-field):not(.ideco-sim-row) { margin-left: 18px; margin-right: 18px; }
 .ideco-sim-row { grid-template-columns: 1fr; gap: 0; }
 .ideco-sim-card .ideco-sim-field, .fs-page .ideco-sim-card > .ideco-sim-field:last-of-type { margin: 0; }
-.fs-page .ideco-sim-row { margin-bottom: 0; }
+.fs-page .ideco-sim-card .ideco-sim-row { margin-bottom: 0; }
 .ideco-sim-card .ideco-sim-field:has(> label:first-child) {
   display: grid; grid-template-columns: 13em minmax(0, 1fr); column-gap: 18px; padding: 0 18px 0 0; border-bottom: 1px solid var(--line);
 }
@@ -1935,4 +1935,32 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
 @media (max-width: 700px) {
   .breadcrumb [aria-current], .breadcrumb span[aria-hidden]:has(+ [aria-current]) { display: none; }
   .breadcrumb { margin-bottom: 8px; }
+}
+
+/* ---- 公開前レビュー(2026-12-27)の直し ---- */
+.site-header-logo { min-width: 0; }
+.site-search input, .industry-select, .kigyou-company-search, .site-header-search-panel input { min-height: 44px; border: 2px solid var(--ink-sub); }
+.byline-note { font-size: 0.875rem; }
+.article-card:visited h2, .related-card:visited, .tool-table a:visited { color: var(--link-visited); }
+.affiliate-cta:visited { color: var(--on-navy); }
+.top-note a { white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+.article-header h1 { text-wrap: balance; }
+.related-articles .related-heading-tool { margin-top: 28px; }
+/* 計算ツールとクイズの箱の中では、章の太い線を出さない */
+.ideco-sim-card h2, .quiz-card h2 { margin-top: 0; padding-top: 0; border-top: 0; }
+.fs-page .fs-card > h2:first-child { margin-top: 32px !important; }
+.fs-page .fs-card .ideco-sim-card h2.fs-subh { margin: 0; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+/* 表: 見出し列を折り返し、1文字ずつの縦並びを防ぐ */
+.compare-table tbody th:first-child, .compare-table td:first-child { white-space: normal; min-width: 7em; max-width: 9em; }
+.data-table-wrap td { min-width: 5em; }
+@media (min-width: 701px) {
+  .fs-page .fs-chart svg .fs-axis, .fs-page svg .fs-axis { font-size: 15px; }
+}
+@media (max-width: 700px) {
+  .data-table-wrap tbody th { white-space: normal; min-width: 5em; }
+  .data-table-wrap:has(thead th:nth-child(4))::before {
+    content: "← 左右にスクロールできます →"; display: block; position: sticky; left: 0;
+    padding: 0 0 8px; font-size: 0.76rem; color: var(--ink-sub);
+  }
+  .tool-table td::before { content: "入れるもの: "; }
 }
