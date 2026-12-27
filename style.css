@@ -1986,6 +1986,7 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
 .form-row > h3 { display: flex; align-items: flex-start; gap: 10px; }
 .row-icon { flex: none; width: 26px; height: 26px; fill: none; stroke: var(--navy); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .form-row > h3 > span { min-width: 0; overflow-wrap: anywhere; }
+.article-header .tags { margin-bottom: 6px; }
 .article-header { padding: 20px 22px 18px; border: 1px solid var(--line); border-top: 3px solid var(--line-strong); }
 @media (max-width: 899px) {
   .top-art { display: none; }
