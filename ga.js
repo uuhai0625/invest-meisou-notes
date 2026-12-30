@@ -17,8 +17,10 @@ if (GA_MEASUREMENT_ID && !isLocalDev) {
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;
-    if (a.matches('a[rel~="sponsored"]')) {
-      var place = a.closest('table') ? 'table' : (a.classList.contains('affiliate-cta') ? 'cta' : 'other');
+    // A8は発行コードを変えられないので、外側の .a8-link の data-place で拾う(2026-12-30)
+    var a8 = a.closest('.a8-link');
+    if (a8 || a.matches('a[rel~="sponsored"]')) {
+      var place = a8 ? a8.dataset.place : a.closest('table') ? 'table' : (a.classList.contains('affiliate-cta') ? 'cta' : 'other');
       gtag('event', 'affiliate_click', {
         link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 40),
         place: place, page_path: location.pathname, transport_type: 'beacon'

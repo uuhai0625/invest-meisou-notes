@@ -1999,3 +1999,13 @@ h1, h2, h3 { letter-spacing: 0; line-height: 1.5; }
   .row-icon { width: 22px; height: 22px; }
   .article-header { padding: 14px 14px 12px; }
 }
+
+/* ---- A8のリンク(2026-12-30): 発行コード(aタグ+計測画像)は一字も変えず、見た目・PR・計測用の値は外側に持たせる ---- */
+.a8-link img { display: inline; vertical-align: baseline; }
+.compare-table thead th .pr-badge { margin-left: 2px; color: inherit; border-color: currentColor; vertical-align: 0.12em; }
+.a8-cta { position: relative; }
+.a8-cta .a8-link a { color: inherit; text-decoration: none; }
+.a8-cta .a8-link a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.a8-cta .a8-link a:focus-visible { outline: none; }
+.a8-cta .a8-link a:focus-visible::after { outline: 3px solid var(--gold); outline-offset: 2px; }
+.a8-cta .pr-badge { margin-left: 6px; color: inherit; border-color: currentColor; }
